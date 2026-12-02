@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A-I-M-U-S-I-C Uploader</title>
+<style>
+ :root{--ink:#1d2327;--muted:#6b7280;--accent:#2DD4BF;--bg:#fdfbf6}
+ *{box-sizing:border-box}
+ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+ .wrap{max-width:720px;margin:0 auto;padding:64px 24px 96px}
+ h1{font-size:34px;margin:0 0 4px;letter-spacing:-.02em}
+ .sub{color:var(--muted);margin:0 0 40px}
+ h2{font-size:19px;margin:36px 0 10px}
+ p{margin:0 0 14px}
+ ul{margin:0 0 14px 20px;padding:0}
+ li{margin:6px 0}
+ code{background:#eef2f1;padding:2px 6px;border-radius:5px;font-size:14px}
+ .bar{height:4px;background:var(--accent);border-radius:4px;width:72px;margin:0 0 28px}
+ footer{margin-top:48px;border-top:1px solid #e6e3dc;padding-top:18px;color:var(--muted);font-size:14px}
+ a{color:#0f766e}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>A-I-M-U-S-I-C Uploader</h1>
+  <p class="sub">Personal publishing tool for the A-I-M-U-S-I-C YouTube channel</p>
+  <div class="bar"></div>
+
+  <h2>What this application does</h2>
+  <p>A-I-M-U-S-I-C Uploader is a private, single-user tool that publishes long-form ambient
+  music videos to its owner's own YouTube channel. It renders an audio mix and a static cover
+  into a video file, writes the description and chapter timestamps, and schedules the upload.</p>
+
+  <h2>Who can use it</h2>
+  <p>Only the channel owner. The application is not offered to the public, has no sign-up,
+  no user accounts and no third-party users.</p>
+
+  <h2>Google data it uses</h2>
+  <ul>
+    <li><code>youtube.upload</code> — upload the generated video files.</li>
+    <li><code>youtube.readonly</code> — read the owner's own channel and video status.</li>
+    <li><code>youtube.force-ssl</code> — set thumbnails, metadata and scheduled publish time.</li>
+  </ul>
+  <p>Access is limited to the owner's own channel. No other account's data is read or written.</p>
+
+  <h2>Contact</h2>
+  <p>Carles Campi — <a href="mailto:carlescampi@gmail.com">carlescampi@gmail.com</a></p>
+
+  <footer>
+    <a href="./privacy.html">Privacy policy</a> · <a href="./terms.html">Terms of service</a>
+  </footer>
+</div>
+</body>
+</html>
